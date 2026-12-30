@@ -1,6 +1,6 @@
 {
   "source_url": "https://www.lrn-wc.usace.army.mil/preschedule.shtml",
-  "fetched_at_utc": "2026-12-30T05:36:26.312111+00:00",
+  "fetched_at_utc": "2026-12-30T06:18:51.435450+00:00",
   "classification_rules": {
     "Wolf Creek": "40-50 MW = 1 unit; >50 MW = 2+ units",
     "Center Hill": "45-55 MW = 1 unit; >55 MW = 2+ units",
@@ -45,13 +45,13 @@
       },
       {
         "time": "0400",
-        "mw": 0,
-        "units": "0"
+        "mw": 40,
+        "units": "1"
       },
       {
         "time": "0500",
-        "mw": 40,
-        "units": "1"
+        "mw": 80,
+        "units": "2+"
       },
       {
         "time": "0600",
@@ -60,23 +60,23 @@
       },
       {
         "time": "0700",
-        "mw": 120,
+        "mw": 80,
         "units": "2+"
       },
       {
         "time": "0800",
-        "mw": 120,
+        "mw": 80,
         "units": "2+"
       },
       {
         "time": "0900",
-        "mw": 120,
-        "units": "2+"
+        "mw": 40,
+        "units": "1"
       },
       {
         "time": "1000",
-        "mw": 80,
-        "units": "2+"
+        "mw": 40,
+        "units": "1"
       },
       {
         "time": "1100",
@@ -85,8 +85,8 @@
       },
       {
         "time": "1200",
-        "mw": 0,
-        "units": "0"
+        "mw": 40,
+        "units": "1"
       },
       {
         "time": "1300",
@@ -115,17 +115,17 @@
       },
       {
         "time": "1800",
-        "mw": 80,
+        "mw": 120,
         "units": "2+"
       },
       {
         "time": "1900",
-        "mw": 80,
+        "mw": 120,
         "units": "2+"
       },
       {
         "time": "2000",
-        "mw": 80,
+        "mw": 120,
         "units": "2+"
       },
       {
@@ -140,8 +140,8 @@
       },
       {
         "time": "2300",
-        "mw": 40,
-        "units": "1"
+        "mw": 0,
+        "units": "0"
       },
       {
         "time": "2400",
@@ -177,28 +177,28 @@
       },
       {
         "time": "0600",
-        "mw": 0,
-        "units": "0"
+        "mw": 15,
+        "units": "1"
       },
       {
         "time": "0700",
-        "mw": 0,
-        "units": "0"
+        "mw": 15,
+        "units": "1"
       },
       {
         "time": "0800",
-        "mw": 0,
-        "units": "0"
+        "mw": 15,
+        "units": "1"
       },
       {
         "time": "0900",
-        "mw": 0,
-        "units": "0"
+        "mw": 15,
+        "units": "1"
       },
       {
         "time": "1000",
-        "mw": 0,
-        "units": "0"
+        "mw": 15,
+        "units": "1"
       },
       {
         "time": "1100",
@@ -227,23 +227,23 @@
       },
       {
         "time": "1600",
+        "mw": 0,
+        "units": "0"
+      },
+      {
+        "time": "1700",
         "mw": 15,
         "units": "1"
       },
       {
-        "time": "1700",
-        "mw": 30,
-        "units": "2+"
-      },
-      {
         "time": "1800",
-        "mw": 30,
-        "units": "2+"
+        "mw": 15,
+        "units": "1"
       },
       {
         "time": "1900",
-        "mw": 30,
-        "units": "2+"
+        "mw": 15,
+        "units": "1"
       },
       {
         "time": "2000",
@@ -252,8 +252,8 @@
       },
       {
         "time": "2100",
-        "mw": 15,
-        "units": "1"
+        "mw": 0,
+        "units": "0"
       },
       {
         "time": "2200",
@@ -294,12 +294,12 @@
       },
       {
         "time": "0500",
-        "mw": 33,
+        "mw": 0,
         "units": "unknown"
       },
       {
         "time": "0600",
-        "mw": 66,
+        "mw": 33,
         "units": "unknown"
       },
       {
@@ -324,7 +324,7 @@
       },
       {
         "time": "1100",
-        "mw": 0,
+        "mw": 33,
         "units": "unknown"
       },
       {
@@ -369,12 +369,12 @@
       },
       {
         "time": "2000",
-        "mw": 66,
+        "mw": 33,
         "units": "unknown"
       },
       {
         "time": "2100",
-        "mw": 66,
+        "mw": 33,
         "units": "unknown"
       },
       {
@@ -416,8 +416,8 @@
       },
       {
         "time": "0500",
-        "mw": 0,
-        "units": "0"
+        "mw": 45,
+        "units": "1"
       },
       {
         "time": "0600",
@@ -436,8 +436,8 @@
       },
       {
         "time": "0900",
-        "mw": 0,
-        "units": "0"
+        "mw": 45,
+        "units": "1"
       },
       {
         "time": "1000",
@@ -471,8 +471,8 @@
       },
       {
         "time": "1600",
-        "mw": 45,
-        "units": "1"
+        "mw": 0,
+        "units": "0"
       },
       {
         "time": "1700",
@@ -496,8 +496,8 @@
       },
       {
         "time": "2100",
-        "mw": 45,
-        "units": "1"
+        "mw": 0,
+        "units": "0"
       },
       {
         "time": "2200",
@@ -568,22 +568,22 @@
       },
       {
         "time": "1100",
-        "mw": 25,
+        "mw": 50,
         "units": "unknown"
       },
       {
         "time": "1200",
-        "mw": 25,
+        "mw": 50,
         "units": "unknown"
       },
       {
         "time": "1300",
-        "mw": 25,
+        "mw": 50,
         "units": "unknown"
       },
       {
         "time": "1400",
-        "mw": 25,
+        "mw": 50,
         "units": "unknown"
       },
       {
@@ -720,7 +720,7 @@
       },
       {
         "time": "1700",
-        "mw": 0,
+        "mw": 30,
         "units": "unknown"
       },
       {
@@ -740,12 +740,12 @@
       },
       {
         "time": "2100",
-        "mw": 0,
+        "mw": 30,
         "units": "unknown"
       },
       {
         "time": "2200",
-        "mw": 0,
+        "mw": 30,
         "units": "unknown"
       },
       {
@@ -762,7 +762,7 @@
     "Cheatham": [
       {
         "time": "0100",
-        "mw": 24,
+        "mw": 12,
         "units": "unknown"
       },
       {
@@ -772,27 +772,27 @@
       },
       {
         "time": "0300",
-        "mw": 12,
+        "mw": 24,
         "units": "unknown"
       },
       {
         "time": "0400",
-        "mw": 12,
+        "mw": 24,
         "units": "unknown"
       },
       {
         "time": "0500",
-        "mw": 12,
+        "mw": 24,
         "units": "unknown"
       },
       {
         "time": "0600",
-        "mw": 24,
+        "mw": 36,
         "units": "unknown"
       },
       {
         "time": "0700",
-        "mw": 24,
+        "mw": 36,
         "units": "unknown"
       },
       {
@@ -812,7 +812,7 @@
       },
       {
         "time": "1100",
-        "mw": 36,
+        "mw": 24,
         "units": "unknown"
       },
       {
@@ -822,7 +822,7 @@
       },
       {
         "time": "1300",
-        "mw": 12,
+        "mw": 24,
         "units": "unknown"
       },
       {
@@ -837,12 +837,12 @@
       },
       {
         "time": "1600",
-        "mw": 24,
+        "mw": 12,
         "units": "unknown"
       },
       {
         "time": "1700",
-        "mw": 36,
+        "mw": 24,
         "units": "unknown"
       },
       {
@@ -877,7 +877,7 @@
       },
       {
         "time": "2400",
-        "mw": 12,
+        "mw": 24,
         "units": "unknown"
       }
     ],
